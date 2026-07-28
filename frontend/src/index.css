@@ -1,0 +1,287 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', sans-serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer utilities {
+  .bg-glass {
+    background: rgba(255, 255, 255, 0.55);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+  }
+  
+  .bg-glass-dark {
+    background: rgba(15, 23, 42, 0.55);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+  }
+
+  .border-glass {
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .border-glass-dark {
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .shadow-glass {
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.12);
+  }
+  
+  /* Additional glass details */
+  .text-glow {
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+  }
+}
+
+/* Milky white & Golden shade admin panel overrides */
+div.bg-\[\#FCF9F2\] .bg-slate-900 {
+  background-color: #ffffff !important;
+  border-color: #EFEADC !important;
+}
+
+div.bg-\[\#FCF9F2\] .bg-slate-950 {
+  background-color: #ffffff !important;
+  border-color: #D6CFC0 !important;
+}
+
+div.bg-\[\#FCF9F2\] .border-slate-800,
+div.bg-\[\#FCF9F2\] .border-slate-850 {
+  border-color: #EFEADC !important;
+}
+
+div.bg-\[\#FCF9F2\] .text-white {
+  color: #0f172a !important;
+}
+
+div.bg-\[\#FCF9F2\] .text-slate-400,
+div.bg-\[\#FCF9F2\] .text-slate-350,
+div.bg-\[\#FCF9F2\] .text-slate-300,
+div.bg-\[\#FCF9F2\] .text-slate-200,
+div.bg-\[\#FCF9F2\] .text-slate-100 {
+  color: #334155 !important;
+}
+
+div.bg-\[\#FCF9F2\] .text-slate-500 {
+  color: #6E5E3B !important;
+}
+
+div.bg-\[\#FCF9F2\] input,
+div.bg-\[\#FCF9F2\] textarea,
+div.bg-\[\#FCF9F2\] select {
+  background-color: #ffffff !important;
+  color: #1e293b !important;
+  border-color: #D6CFC0 !important;
+}
+
+div.bg-\[\#FCF9F2\] input:focus,
+div.bg-\[\#FCF9F2\] textarea:focus,
+div.bg-\[\#FCF9F2\] select:focus {
+  border-color: #B20600 !important;
+  --tw-ring-color: #B20600 !important;
+}
+
+/* Fix active button states inside editors & select elements */
+div.bg-\[\#FCF9F2\] .bg-slate-800 {
+  background-color: #F5EFE0 !important;
+  color: #5C4D2E !important;
+}
+div.bg-\[\#FCF9F2\] .bg-slate-800:hover {
+  background-color: #EFE9D6 !important;
+}
+div.bg-\[\#FCF9F2\] button.bg-slate-800 {
+  color: #5C4D2E !important;
+}
+div.bg-\[\#FCF9F2\] button.text-white {
+  color: #ffffff !important; /* Keep primary white-text buttons white */
+}
+
+/* ============================================================
+   Blog HTML Content — Frontend Display Styles
+   Mirrors the editor's ProseMirror CSS for the public website.
+   Applied to: .blog-html-content in Blogdetails.jsx
+   ============================================================ */
+
+.blog-html-content {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #1e293b;
+  word-break: break-word;
+}
+
+/* ── Headings ── */
+.blog-html-content h1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 1.6em 0 0.5em;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+}
+.blog-html-content h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 1.4em 0 0.5em;
+  color: #0f172a;
+}
+.blog-html-content h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 1.2em 0 0.4em;
+  color: #1e293b;
+}
+
+/* ── Paragraph ── */
+.blog-html-content p {
+  margin: 0.75em 0;
+}
+
+/* ── Bold / Italic / Strike / Underline ── */
+.blog-html-content strong { font-weight: 700; color: #0f172a; }
+.blog-html-content em { font-style: italic; }
+.blog-html-content s { text-decoration: line-through; opacity: 0.6; }
+.blog-html-content u { text-decoration: underline; }
+
+/* ── Lists ── */
+.blog-html-content ul,
+.blog-html-content ol {
+  margin: 0.75em 0 0.75em 1.75em;
+  padding: 0;
+}
+.blog-html-content ul { list-style-type: disc; }
+.blog-html-content ol { list-style-type: decimal; }
+.blog-html-content li { margin: 0.3em 0; }
+.blog-html-content li > p { margin: 0; }
+
+/* ── Blockquote ── */
+.blog-html-content blockquote {
+  border-left: 4px solid #B20600;
+  padding: 0.6em 1.2em;
+  margin: 1.2em 0;
+  color: #475569;
+  font-style: italic;
+  background: rgba(178, 6, 0, 0.04);
+  border-radius: 0 8px 8px 0;
+}
+
+/* ── Inline Code ── */
+.blog-html-content code {
+  font-family: 'Fira Code', 'Courier New', monospace;
+  background: #f1f5f9;
+  color: #B20600;
+  padding: 0.15em 0.45em;
+  border-radius: 4px;
+  font-size: 0.875em;
+}
+
+/* ── Code Block ── */
+.blog-html-content pre {
+  background: #0f172a;
+  color: #e2e8f0;
+  border-radius: 10px;
+  padding: 1.2em;
+  margin: 1.2em 0;
+  overflow-x: auto;
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+.blog-html-content pre code {
+  background: transparent;
+  color: inherit;
+  padding: 0;
+  font-size: inherit;
+}
+
+/* ── Highlighted text ── */
+.blog-html-content mark {
+  background: #fbbf24;
+  color: #1e293b;
+  border-radius: 3px;
+  padding: 0 0.15em;
+}
+
+/* ── Horizontal Rule ── */
+.blog-html-content hr {
+  border: none;
+  border-top: 2px solid #e2e8f0;
+  margin: 2em 0;
+}
+
+/* ── Links ── */
+.blog-html-content a {
+  color: #B20600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: opacity 0.2s;
+}
+.blog-html-content a:hover { opacity: 0.75; }
+
+/* ── Images ── */
+.blog-html-content img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 1.5em auto;
+  border-radius: 12px;
+  object-fit: contain;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+}
+
+/* ── Tables ── */
+.blog-html-content table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1.5em 0;
+  font-size: 0.95rem;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+}
+.blog-html-content th,
+.blog-html-content td {
+  border: 1px solid #e2e8f0;
+  padding: 10px 16px;
+  vertical-align: top;
+  text-align: left;
+}
+.blog-html-content th {
+  background-color: #1e293b;
+  color: #f8fafc;
+  font-weight: 700;
+  font-family: 'Outfit', sans-serif;
+}
+.blog-html-content td {
+  background-color: #ffffff;
+  color: #334155;
+}
+.blog-html-content tr:nth-child(even) td {
+  background-color: #f8fafc;
+}
+
+/* ── YouTube / iframe embeds ── */
+.blog-html-content iframe {
+  max-width: 100%;
+  width: 100%;
+  border-radius: 10px;
+  margin: 1.5em 0;
+  border: 1px solid #e2e8f0;
+  aspect-ratio: 16 / 9;
+}

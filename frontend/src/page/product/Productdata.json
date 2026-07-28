@@ -1,0 +1,981 @@
+[
+  {
+    "id": "Front-cover-petrol-3804",
+    "name": "Front cover petrol-3804",
+    "description": "The Front Cover Petrol-3804 is crafted with precision to ensure perfect engine sealing and protection. Designed for petrol engines, it prevents oil leaks, maintains optimal lubrication, and enhances performance reliability. Built from durable materials, it withstands extreme temperatures and ensures long-term engine efficiency and smooth operation.",
+    "longDescription": "The Front Cover Petrol-3804 is made with advanced-grade metal and precision machining to ensure perfect alignment and leak-free performance. It plays a crucial role in protecting internal engine components while maintaining oil pressure and sealing integrity, ensuring reliability even under demanding driving conditions.",
+    "features": [
+      "Durable, high-strength alloy construction",
+      "Perfect fit for petrol engine assemblies",
+      "Resists heat, corrosion, and wear",
+      "Engineered for long service life"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "FC-3804",
+    "image": "/assets/image/products/Front-cover-petrol-3804.jpg",
+    "banner": "/assets/image/banner/engine-banner.jpg"
+  },
+  {
+    "id": "Anchor-Bracket-Coral",
+    "name": "Anchor Bracket coral",
+    "description": "The Anchor Bracket Coral provides sturdy engine mounting support and vibration control for stable performance. Engineered from high-tensile materials, it ensures proper alignment of engine and gearbox components. Its corrosion-resistant design enhances durability, reduces noise, and improves the vehicle’s overall structural integrity and driving comfort.",
+    "longDescription": "Engineered with high-tensile steel, the Anchor Bracket Coral is designed to absorb vibration and enhance engine stability. Its strong mounting points ensure precision fitment, improving alignment and performance while reducing mechanical strain on engine components during operation.",
+    "features": [
+      "High-strength, rust-resistant metal build",
+      "Precision-engineered for vibration absorption",
+      "Supports stable engine and gearbox mounting",
+      "Ensures smoother vehicle operation"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "AB-2025",
+    "image": "/assets/image/products/Anchor-Bracket-coral.jpg",
+    "banner": "/assets/image/banner/anchor-banner.jpg"
+  },
+  {
+    "id": "Rear-cover-5S-192",
+    "name": "Rear cover 5S-192",
+    "description": "The Rear Cover 5S-192 is a precision-engineered component that safeguards internal gearbox parts from dust, debris, and oil leakage. Made from premium-grade metal, it ensures efficient sealing, enhances transmission performance, and prolongs the lifespan of gears by maintaining consistent lubrication and operational balance.",
+    "longDescription": "Designed for durability, the Rear Cover 5S-192 prevents oil leaks and contamination in gearbox assemblies. Built from reinforced materials, it provides a tight seal that improves lubrication efficiency and helps maintain smooth gear shifts under heavy load and high-speed conditions.",
+    "features": [
+      "Protects gearbox internals from contaminants",
+      "Ensures tight oil sealing and performance",
+      "Manufactured from high-strength metal",
+      "Improves gearbox lifespan and efficiency"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "RC-5192",
+    "image": "/assets/image/products/Rear-cover-5S-192.jpg",
+    "banner": "/assets/image/banner/rear-cover-banner.jpg"
+  },
+  {
+    "id": "Top-cover-4S",
+    "name": "Top cover-4S",
+    "description": "The Top Cover-4S is a precisely engineered engine housing component designed to provide robust protection and seamless alignment for internal parts. Its durable build ensures effective sealing, reduces vibration, and enhances performance reliability for long-term operation in high-stress automotive environments.",
+    "longDescription": "Engineered with precision, the Top Cover-4S ensures superior sealing and structural stability for engine assemblies. Its corrosion-resistant design helps maintain consistent pressure, reduce noise, and extend component life. Ideal for vehicles operating under demanding conditions, it delivers dependable performance and minimal maintenance requirements.",
+    "features": [
+      "Provides durable engine housing protection",
+      "Ensures vibration-free and sealed performance",
+      "Crafted from corrosion-resistant materials",
+      "Enhances long-term engine reliability"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "TC-4S",
+    "image": "/assets/image/products/Top-cover-4S.jpg",
+    "banner": "/assets/image/banner/top-cover-banner.jpg"
+  },
+  {
+    "id": "Top-cover-housing-coral",
+    "name": "Top cover housing-coral",
+    "description": "The Top Cover Housing-Coral offers exceptional strength and precision for engine protection and heat management. Designed for perfect fitting, it ensures efficient sealing, stability, and longevity under demanding operating conditions, making it ideal for modern vehicles requiring high-performance durability.",
+    "longDescription": "Built for superior performance, the Top Cover Housing-Coral protects vital engine components from dust and oil leaks while maintaining structural rigidity. Its premium-grade materials provide long-lasting durability and resistance against thermal stress, ensuring smooth engine operation and extended service life.",
+    "features": [
+      "Provides stable engine sealing and protection",
+      "Prevents oil leaks and dust contamination",
+      "Made from heat-resistant premium materials",
+      "Extends overall engine durability"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "TCH-CORAL",
+    "image": "/assets/image/products/Top-cover-housing-coral.jpg",
+    "banner": "/assets/image/banner/top-cover-housing-banner.jpg"
+  },
+  {
+    "id": "Front-cover-4S",
+    "name": "Front cover-4S",
+    "description": "The Front Cover-4S serves as a high-quality protective casing for engine and gearbox assemblies. Manufactured with advanced materials, it offers superior resistance to heat and pressure, ensuring consistent performance, minimal wear, and long-lasting dependability in automotive applications.",
+    "longDescription": "The Front Cover-4S ensures efficient protection of engine internals while maintaining perfect sealing and mechanical balance. Its precisely engineered fit reduces vibration, improves lubrication, and prevents oil leakage — essential for high-performance engines that demand optimal stability and strength.",
+    "features": [
+      "Ensures proper engine sealing and stability",
+      "Resists high temperature and pressure",
+      "Prevents oil leaks and wear",
+      "Improves performance consistency"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "FC-4S",
+    "image": "/assets/image/products/Front-cover-4S.jpg",
+    "banner": "/assets/image/banner/front-cover-banner.jpg"
+  },
+  {
+    "id": "Lock-plate",
+    "name": "Lock plate",
+    "description": "The Lock Plate is a durable and precisely machined component that provides secure fastening and prevents loosening of critical engine and gearbox elements. Its sturdy design maintains alignment, minimizes vibration, and ensures reliable operation in high-performance mechanical environments.",
+    "longDescription": "Designed for high-stress automotive systems, the Lock Plate provides a firm locking mechanism that prevents loosening under vibration or heat. Built from hardened steel, it offers exceptional strength and reliability, maintaining accurate component positioning for safer and longer-lasting performance.",
+    "features": [
+      "Prevents loosening of mechanical assemblies",
+      "Maintains perfect alignment and safety",
+      "Made from high-strength hardened steel",
+      "Ideal for high-performance engine systems"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "LP-4007",
+    "image": "/assets/image/products/Lock-plate.jpg",
+    "banner": "/assets/image/banner/lock-plate-banner.jpg"
+  },
+  {
+    "id": "Front-cover-5S-3806",
+    "name": "Front cover-5S-3806",
+    "description": "The Front Cover-5S-3806 is a robust and precisely engineered engine component that ensures reliable sealing and protection of gearbox internals. Built for high performance, it offers resistance to heat, oil, and vibration, ensuring stable operation in all driving conditions.",
+    "longDescription": "Designed to deliver superior protection and efficiency, the Front Cover-5S-3806 ensures tight sealing between engine and gearbox assemblies. Its heavy-duty construction prevents oil leakage and contamination, supporting consistent power transmission and durability in demanding automotive environments.",
+    "features": [
+      "Provides strong engine and gearbox sealing",
+      "Prevents oil leaks and dust intrusion",
+      "Manufactured from durable, heat-resistant materials",
+      "Enhances long-term performance and reliability"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "FC-53806",
+    "image": "/assets/image/products/Front-cover-5S-3806.jpg",
+    "banner": "/assets/image/banner/front-cover-5S-3806-banner.jpg"
+  },
+  {
+    "id": "Front-cover-1T-3802",
+    "name": "Front cover 1T-3802",
+    "description": "The Front Cover 1T-3802 is an advanced component engineered to ensure smooth alignment between engine and gearbox parts. It enhances system durability, prevents leaks, and maintains structural integrity even under high temperature and pressure conditions.",
+    "longDescription": "Precision-engineered for superior performance, the Front Cover 1T-3802 delivers excellent sealing and mechanical strength. Its optimized fit ensures minimal vibration, effective oil retention, and reliable engine protection, making it an essential part for achieving long-term operational stability.",
+    "features": [
+      "Provides precise alignment for engine components",
+      "Reduces vibration and ensures tight sealing",
+      "Made from high-strength composite metal",
+      "Improves durability under heat and pressure"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "FC-13802",
+    "image": "/assets/image/products/Front-cover-1T-3802.jpg",
+    "banner": "/assets/image/banner/front-cover-1T-3802-banner.jpg"
+  },
+  {
+    "id": "Top-cover-5S-175",
+    "name": "Top cover 5S-175",
+    "description": "The Top Cover 5S-175 is a precision-engineered engine component designed to deliver superior protection and sealing performance. Built with durable materials, it provides structural support and ensures consistent operation for advanced engine systems.",
+    "longDescription": "Crafted for maximum reliability, the Top Cover 5S-175 ensures proper enclosure of engine components, maintaining lubrication and heat balance. Its reinforced build reduces wear and noise, offering exceptional protection and performance stability even under continuous stress and high-speed operation.",
+    "features": [
+      "Ensures complete protection for engine internals",
+      "Enhances sealing efficiency and lubrication control",
+      "Constructed from high-grade metal alloys",
+      "Ideal for high-performance automotive engines"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "TC-5175",
+    "image": "/assets/image/products/Top-cover-5S-175.jpg",
+    "banner": "/assets/image/banner/top-cover-5S-175-banner.jpg"
+  },
+  {
+    "id": "Rear-half-5S-3834",
+    "name": "Rear half 5S-3834",
+    "description": "The Rear Half 5S-3834 is a heavy-duty gearbox component engineered for precise motion transmission and mechanical reliability under demanding operating conditions.",
+    "longDescription": "Built for durability and accuracy, the Rear Half 5S-3834 plays a vital role in maintaining gearbox balance and stability. Its precision-fit design minimizes friction and vibration, ensuring optimal torque distribution and consistent performance across prolonged use.",
+    "features": [
+      "Delivers precise motion transmission and control",
+      "Constructed with high-strength alloy for durability",
+      "Minimizes vibration and friction in the gearbox",
+      "Ensures long-term operational reliability"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "RH-53834",
+    "image": "/assets/image/products/Rear-half-5s-3834.jpg",
+    "banner": "/assets/image/banner/rear-half-5S-3834-banner.jpg"
+  },
+  {
+    "id": "Rear-half-5S-3829",
+    "name": "Rear half 5S-3829",
+    "description": "The Rear Half 5S-3829 is a precision-engineered gearbox housing designed to absorb vibrations and maintain consistent driving comfort and stability.",
+    "longDescription": "Engineered with advanced vibration-damping technology, the Rear Half 5S-3829 enhances vehicle control and gearbox efficiency. It ensures optimal sealing, reduces operational noise, and extends the life of internal gearbox components under continuous load conditions.",
+    "features": [
+      "Reduces vibration and noise during operation",
+      "Enhances driving comfort and gearbox performance",
+      "Built with corrosion-resistant materials",
+      "Ensures smooth power transfer and alignment"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "RH-53829",
+    "image": "/assets/image/products/Rear-half-5s-3829.jpg",
+    "banner": "/assets/image/banner/rear-half-5S-3829-banner.jpg"
+  },
+  {
+    "id": "Rear-cover-4S-188",
+    "name": "Rear cover 4S-188",
+    "description": "The Rear Cover 4S-188 is a rugged and durable gearbox enclosure ensuring consistent performance, sealing, and mechanical stability in heavy-duty systems.",
+    "longDescription": "Designed for exceptional endurance, the Rear Cover 4S-188 provides complete protection against oil leaks and contaminants. Its robust construction maintains internal pressure balance, supports efficient lubrication, and prolongs gearbox lifespan even in high-stress operations.",
+    "features": [
+      "Provides superior sealing and dust protection",
+      "Prevents oil leakage and contamination",
+      "Made from reinforced metal for heavy-duty use",
+      "Improves gearbox stability and efficiency"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "RC-4188",
+    "image": "/assets/image/products/Rear-cover-4s-188.jpg",
+    "banner": "/assets/image/banner/rear-cover-4S-188-banner.jpg"
+  },
+  {
+    "id": "C-Mount-Coral",
+    "name": "C Mount-Coral",
+    "description": "The C Mount-Coral is a high-precision steering yoke component crafted to support heavy-duty steering systems with stability and strength.",
+    "longDescription": "Built with industrial-grade materials, the C Mount-Coral offers enhanced rigidity and corrosion resistance. It ensures smooth rotation, precise steering control, and long-term alignment integrity in demanding automotive applications.",
+    "features": [
+      "Provides stable and secure steering linkage",
+      "Constructed for heavy-duty steering mechanisms",
+      "Corrosion-resistant and long-lasting performance",
+      "Ensures precise steering alignment and control"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "CM-CRL",
+    "image": "/assets/image/products/C-Mount-coral.jpg",
+    "banner": "/assets/image/banner/c-mount-coral-banner.jpg"
+  },
+  {
+    "id": "Shifter-fork-Coral-3806",
+    "name": "Shifter fork-Coral 3806",
+    "description": "The Shifter Fork-Coral 3806 is a precision-engineered gearbox component enabling smooth gear transitions and reliable torque delivery.",
+    "longDescription": "Crafted with accuracy, the Shifter Fork-Coral 3806 ensures seamless gear engagement and prevents mechanical wear. Its hardened steel design guarantees exceptional strength, efficient shifting, and consistent performance under both manual and automatic transmissions.",
+    "features": [
+      "Ensures smooth and reliable gear shifting",
+      "Prevents premature wear of gearbox components",
+      "Built from heat-treated alloy for durability",
+      "Optimized for precision and long service life"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "SF-CRL3806",
+    "image": "/assets/image/products/Shifter-fork-coral-3806.jpg",
+    "banner": "/assets/image/banner/shifter-fork-coral-3806-banner.jpg"
+  },
+  {
+    "id": "Bracket-Coral",
+    "name": "Bracket-Coral",
+    "description": "The Bracket-Coral is a robust mounting component designed to ensure accurate alignment and stability in engine and gearbox assemblies.",
+    "longDescription": "Engineered from high-tensile steel, the Bracket-Coral provides dependable structural support for mechanical assemblies. Its corrosion-resistant finish and precision-drilled mounting holes guarantee secure installation and long-lasting durability even under continuous vibration and thermal expansion.",
+    "features": [
+      "Ensures accurate component alignment",
+      "Made from heavy-duty corrosion-resistant steel",
+      "Reduces vibration and enhances stability",
+      "Designed for long-term reliability in harsh environments"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "BC-CRL",
+    "image": "/assets/image/products/Bracket-coral.jpg",
+    "banner": "/assets/image/banner/bracket-coral-banner.jpg"
+  },
+  {
+    "id": "Crank-Case",
+    "name": "Crank Case",
+    "description": "The Crank Case is a precision-engineered housing that protects the engine’s crankshaft and internal components from contaminants and impact damage.",
+    "longDescription": "Constructed with high-grade aluminum alloy, the Crank Case ensures superior heat dissipation, rigidity, and oil retention. Its leak-proof sealing and accurate machining enhance engine efficiency, reduce wear, and ensure optimal crankshaft performance under high RPM conditions.",
+    "features": [
+      "Provides complete protection for internal engine parts",
+      "Manufactured with high-strength aluminum alloy",
+      "Ensures efficient oil management and cooling",
+      "Improves engine performance and longevity"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "CC-0017",
+    "image": "/assets/image/products/Crank-case.jpg",
+    "banner": "/assets/image/banner/crank-case-banner.jpg"
+  },
+  {
+    "id": "Water-Pump-Body",
+    "name": "Water Pump Body",
+    "description": "The Water Pump Body is a high-performance housing unit designed to facilitate smooth coolant flow and maintain optimal engine temperature.",
+    "longDescription": "Crafted from precision-cast metal, the Water Pump Body ensures effective coolant circulation and thermal management. Its reinforced construction withstands pressure fluctuations, preventing leaks and maintaining consistent engine performance across all operating temperatures.",
+    "features": [
+      "Ensures efficient coolant flow and engine cooling",
+      "Made from corrosion-resistant die-cast metal",
+      "Prevents leakage under high-pressure conditions",
+      "Enhances overall engine thermal stability"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "WPB-0018",
+    "image": "/assets/image/products/Water-pump-body.jpg",
+    "banner": "/assets/image/banner/water-pump-body-banner.jpg"
+  },
+  {
+    "id": "Thermostat-Cover-112",
+    "name": "Thermostat Cover-112",
+    "description": "The Thermostat Cover-112 is a precision-engineered component that securely houses the thermostat, ensuring accurate temperature regulation within the engine system.",
+    "longDescription": "Built with durable aluminum alloy, the Thermostat Cover-112 prevents coolant leakage while maintaining an optimal seal between engine components. Its heat-resistant design supports long-term stability and ensures efficient thermal control even under extreme driving conditions.",
+    "features": [
+      "Maintains optimal coolant flow and temperature control",
+      "Constructed with heat-resistant aluminum alloy",
+      "Prevents coolant leakage and pressure loss",
+      "Ensures stable thermal regulation in all conditions"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "TC-112",
+    "image": "/assets/image/products/Thermostat-cover-112.jpg",
+    "banner": "/assets/image/banner/thermostat-cover-112-banner.jpg"
+  },
+  {
+    "id": "Thermostat-Cover-107",
+    "name": "Thermostat Cover-107",
+    "description": "The Thermostat Cover-107 ensures a secure seal for the thermostat housing, maintaining consistent fluid pressure and efficient temperature control.",
+    "longDescription": "Precision-crafted to deliver durability and performance, the Thermostat Cover-107 helps regulate coolant flow and engine temperature. Its corrosion-resistant structure and perfect fit minimize maintenance needs and enhance the longevity of the cooling system.",
+    "features": [
+      "Ensures proper sealing of thermostat housing",
+      "Maintains consistent coolant flow and pressure",
+      "Prevents leaks and overheating issues",
+      "Corrosion-resistant and long-lasting construction"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "TC-107",
+    "image": "/assets/image/products/Thermostat-cover-107.jpg",
+    "banner": "/assets/image/banner/thermostat-cover-107-banner.jpg"
+  },
+  {
+    "id": "Bracket-Alternator-3808",
+    "name": "Bracket Alternator-3808",
+    "description": "The Bracket Alternator-3808 is a precision mounting component designed to hold the alternator securely in place, ensuring belt alignment and vibration-free operation.",
+    "longDescription": "Crafted from reinforced steel, the Bracket Alternator-3808 provides exceptional strength and durability to support alternator assemblies under continuous mechanical stress. Its corrosion-resistant coating enhances longevity, while its accurate fit ensures proper tension and alignment of the drive belt system.",
+    "features": [
+      "Provides stable and secure alternator mounting",
+      "Made from high-tensile steel for long-term durability",
+      "Prevents vibration and belt misalignment",
+      "Corrosion-resistant surface for extended life"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "BA-3808",
+    "image": "/assets/image/products/Bracket-alternator-3808.jpg",
+    "banner": "/assets/image/banner/bracket-alternator-banner.jpg"
+  },
+  {
+    "id": "Rear-Cover-5S-196",
+    "name": "Rear Cover 5S-196",
+    "description": "The Rear Cover 5S-196 is a high-precision housing component that protects and seals the gearbox’s rear section for optimal performance.",
+    "longDescription": "Engineered for durability and precision, the Rear Cover 5S-196 provides excellent protection for gearbox internals from dust, oil leakage, and wear. Made with high-grade metal alloy, it ensures a tight seal that enhances lubrication efficiency and prevents premature component damage.",
+    "features": [
+      "Seals gearbox components and prevents oil leaks",
+      "Protects internal gears from contamination",
+      "Improves lubrication consistency and gear longevity",
+      "High-precision design for perfect fitment"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "RC-5196",
+    "image": "/assets/image/products/Rear-cover-5s-196.jpg",
+    "banner": "/assets/image/banner/rear-cover-5s-196-banner.jpg"
+  },
+  {
+    "id": "Cover-Front",
+    "name": "Cover Front",
+    "description": "The Cover Front provides superior protection for engine components while maintaining a sleek and durable design.",
+    "longDescription": "Crafted from high-quality materials, the Cover Front acts as a shield for essential engine parts, safeguarding them from dust, debris, and heat. Its precision fit ensures optimal performance, while its corrosion-resistant finish enhances the engine’s appearance and longevity. Ideal for maintaining engine integrity in harsh driving conditions.",
+    "features": [
+      "Protects engine components from dust and debris",
+      "High-strength, corrosion-resistant construction",
+      "Precision fit for easy installation and secure hold",
+      "Enhances engine bay appearance and durability"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "EM-0023",
+    "image": "/assets/image/products/Cover-Front.jpg",
+    "banner": "/assets/image/banner/engine-mount-banner.jpg"
+  },
+  {
+    "id": "RBD-HERO-HONDA",
+    "name": "RBD HERO HONDA",
+    "description": "The RBD HERO HONDA Brake Drum is engineered for consistent braking performance, reliability, and durability for two-wheelers.",
+    "longDescription": "Made from high-grade cast iron, the RBD HERO HONDA Brake Drum delivers smooth braking, excellent heat dissipation, and long service life. Its precisely machined surface ensures uniform contact with the brake shoes, providing stable braking performance in all conditions.",
+    "features": [
+      "Provides consistent and reliable braking",
+      "High-grade cast iron construction for strength",
+      "Excellent heat dissipation during operation",
+      "Precision-machined surface for uniform contact"
+    ],
+    "category": "BRAKE DRUM",
+    "sku": "RBD-HH",
+    "image": "/assets/image/products/RBD-HERO-HONDA.jpg",
+    "banner": "/assets/image/banner/rbd-hero-honda-banner.jpg"
+  },
+  {
+    "id": "ACTIVA-6G",
+    "name": "ACTIVA 6G",
+    "description": "The ACTIVA 6G Brake Drum is designed for high braking efficiency, safety, and smooth control for Honda Activa scooters.",
+    "longDescription": "Specifically engineered for the ACTIVA 6G model, this brake drum provides superior thermal stability and even wear resistance. Its robust design enhances braking control, reduces vibration, and ensures optimal performance for both city and highway riding conditions.",
+    "features": [
+      "Compatible with Honda Activa 6G scooters",
+      "Ensures safe and smooth braking performance",
+      "Made from durable, high-strength materials",
+      "Provides even wear and extended lifespan"
+    ],
+    "category": "BRAKE DRUM",
+    "sku": "BD-A6G",
+    "image": "/assets/image/products/ACTIVA-6G.jpg",
+    "banner": "/assets/image/banner/activa-6g-banner.jpg"
+  },
+  {
+    "id": "RBD-ACTIVA-NEW-MODEL",
+    "name": "RBD ACTIVA NEW MODEL",
+    "description": "The RBD ACTIVA NEW MODEL Brake Drum delivers superior stopping power and smooth performance, engineered for the latest generation of Honda Activa scooters.",
+    "longDescription": "Built for precision and endurance, the RBD ACTIVA NEW MODEL Brake Drum offers excellent heat dissipation and consistent braking performance. Crafted from high-grade cast iron, it ensures durability under extreme conditions and maintains braking efficiency over long-term use.",
+    "features": [
+      "Designed for new model Honda Activa scooters",
+      "Provides smooth, stable braking performance",
+      "High-strength cast iron for durability",
+      "Excellent heat dissipation for extended lifespan"
+    ],
+    "category": "BRAKE DRUM",
+    "sku": "RBD-ACT-NEW",
+    "image": "/assets/image/products/RBD-ACTIVA-NEW-MODEl.jpg",
+    "banner": "/assets/image/banner/rbd-activa-new-banner.jpg"
+  },
+  {
+    "id": "FBD-HERO-HONDA",
+    "name": "FBD HERO HONDA",
+    "description": "The FBD HERO HONDA Brake Drum ensures consistent performance and safety with optimized balance and heat resistance.",
+    "longDescription": "Precision-engineered for Hero Honda models, the FBD HERO HONDA Brake Drum is built with high-grade materials that enhance friction stability and longevity. It provides smooth braking, resists distortion under high temperature, and ensures effective deceleration on all terrains.",
+    "features": [
+      "Optimized for Hero Honda two-wheeler models",
+      "Delivers stable braking under heavy use",
+      "Manufactured with precision balancing for smooth rides",
+      "Improved heat resistance for long-lasting performance"
+    ],
+    "category": "BRAKE DRUM",
+    "sku": "FBD-HH",
+    "image": "/assets/image/products/FBD-HERO-HONDA.jpg",
+    "banner": "/assets/image/banner/fbd-hero-honda-banner.jpg"
+  },
+  {
+    "id": "SCOOTY-PEP",
+    "name": "SCOOTY PEP",
+    "description": "The SCOOTY PEP Brake Drum provides excellent braking control and safety, specifically engineered for light scooters and city rides.",
+    "longDescription": "Crafted with a lightweight yet durable design, the SCOOTY PEP Brake Drum ensures superior braking response and reduced vibration. Its precision machining guarantees perfect wheel balance, while the robust surface coating prevents rust and wear for long-term reliability.",
+    "features": [
+      "Tailored for Scooty Pep and similar scooters",
+      "Lightweight yet strong construction",
+      "Ensures stable braking and low vibration",
+      "Corrosion-resistant coating for extended use"
+    ],
+    "category": "BRAKE DRUM",
+    "sku": "BD-SP",
+    "image": "/assets/image/products/SCOOTY-PEP.jpg",
+    "banner": "/assets/image/banner/scooty-pep-banner.jpg"
+  },
+  {
+    "id": "RBD-YAMAHA",
+    "name": "RBD YAMAHA",
+    "description": "The RBD YAMAHA Brake Drum is engineered to deliver strong, reliable braking performance and improved handling for Yamaha scooters.",
+    "longDescription": "Built with high-precision engineering, the RBD YAMAHA Brake Drum ensures smooth braking and excellent wear resistance. Designed to perform under varying road conditions, it offers consistent friction levels and helps maintain wheel alignment and stability.",
+    "features": [
+      "Specially designed for Yamaha scooter models",
+      "Delivers consistent and smooth braking",
+      "Constructed from high-strength cast material",
+      "Resists deformation and heat-induced wear"
+    ],
+    "category": "BRAKE DRUM",
+    "sku": "RBD-YMH",
+    "image": "/assets/image/products/RBD-YAMAHA.jpg",
+    "banner": "/assets/image/banner/rbd-yamaha-banner.jpg"
+  },
+  {
+    "id": "FBD-YAMAHA",
+    "name": "FBD YAMAHA",
+    "description": "The FBD YAMAHA Brake Drum is designed for precise braking control, enhanced stability, and superior wear resistance.",
+    "longDescription": "Manufactured with cutting-edge metallurgy, the FBD YAMAHA Brake Drum provides dependable braking and long service life. Its robust construction minimizes noise and vibration, ensuring smooth operation and optimal safety across varied driving conditions.",
+    "features": [
+      "Engineered for Yamaha two-wheeler applications",
+      "Reduces vibration and enhances stability",
+      "Provides uniform braking pressure and durability",
+      "Long-lasting and heat-resistant design"
+    ],
+    "category": "BRAKE DRUM",
+    "sku": "FBD-YMH",
+    "image": "/assets/image/products/FBD-YAMAHA.jpg",
+    "banner": "/assets/image/banner/fbd-yamaha-banner.jpg"
+  },
+
+  {
+    "id": "FBD-SUPER-SPLENDER",
+    "name": "FBD SUPER SPLENDER",
+    "description": "Durable bushings that reduce noise and vibration for smoother rides.",
+    "longDescription": "The FBD SUPER SPLENDER Brake Drum is crafted for exceptional durability and performance. Its premium-grade materials ensure reduced wear, minimal vibration, and smooth braking, making it ideal for long-term use in challenging driving conditions.",
+    "features": [
+      "Optimized for Hero Super Splendor motorcycles",
+      "Enhanced braking efficiency and control",
+      "Vibration and noise reduction design",
+      "Durable, long-lasting, and heat-resistant structure"
+    ],
+    "category": "BRAKE DRUM",
+    "sku": "FBD-SPL",
+    "image": "/assets/image/products/FBD-SUPER-SPLENDER.jpg",
+    "banner": "/assets/image/banner/fbd-super-splender-banner.jpg"
+  },
+  {
+    "id": "CLUTCH-COVER-70CC",
+    "name": "CLUTCH COVER 70CC",
+    "description": "Durable bushings that reduce noise and vibration for smoother rides.",
+    "longDescription": "The CLUTCH COVER 70CC Brake Drum ensures consistent braking control and stability for compact engine systems. Designed with precision, it reduces vibration and wear, extending the life of your two-wheeler’s braking system.",
+    "features": [
+      "Engineered for 70cc motorcycle models",
+      "Precision fit for enhanced braking response",
+      "Minimizes vibration and noise during operation",
+      "Built for durability and heat resistance"
+    ],
+    "category": "BRAKE DRUM",
+    "sku": "CC-70CC",
+    "image": "/assets/image/products/CLUTCH-COVER-70CC.jpg",
+    "banner": "/assets/image/banner/clutch-cover-70cc-banner.jpg"
+  },
+  {
+    "id": "RR-SUZUKI",
+    "name": "RR SUZUKI",
+    "description": "Durable bushings that reduce noise and vibration for smoother rides.",
+    "longDescription": "The RR SUZUKI Brake Drum is designed for superior braking stability and control. With advanced metallurgy, it ensures long service life, smooth operation, and reliable performance across various riding conditions.",
+    "features": [
+      "Specifically designed for Suzuki two-wheelers",
+      "Delivers balanced braking performance",
+      "Reduces vibration and ensures smooth rides",
+      "Built with heat and wear-resistant materials"
+    ],
+    "category": "BRAKE DRUM",
+    "sku": "RR-SUZ",
+    "image": "/assets/image/products/RR-SUZUKI.jpg",
+    "banner": "/assets/image/banner/rr-suzuki-banner.jpg"
+  },
+  {
+    "id": "FBD-RR-XL",
+    "name": "FBD RR XL",
+    "description": "Durable bushings that reduce noise and vibration for smoother rides.",
+    "longDescription": "The FBD RR XL Brake Drum is engineered to deliver stable braking and durability for heavy-duty use. It minimizes vibrations while maintaining precise braking response and long-lasting performance.",
+    "features": [
+      "Designed for TVS XL models",
+      "Provides consistent braking and stability",
+      "Reduces vibration and enhances control",
+      "Durable and heat-resistant for longer lifespan"
+    ],
+    "category": "BRAKE DRUM",
+    "sku": "FBD-RRXL",
+    "image": "/assets/image/products/FBD-RR-XL.jpg",
+    "banner": "/assets/image/banner/fbd-rr-xl-banner.jpg"
+  },
+  {
+    "id": "FBD-KINETICK-HONDA",
+    "name": "FBD KINETICK HONDA",
+    "description": "Durable bushings that reduce noise and vibration for smoother rides.",
+    "longDescription": "The FBD KINETICK HONDA Brake Drum is tailored for precise braking performance and stability. Its strong construction ensures reduced wear and vibration, enhancing the overall riding experience.",
+    "features": [
+      "Designed for Kinetic Honda scooters",
+      "Provides smooth and efficient braking",
+      "Vibration-reducing structure for quiet operation",
+      "Built to withstand high-temperature conditions"
+    ],
+    "category": "BRAKE DRUM",
+    "sku": "FBD-KH",
+    "image": "/assets/image/products/FBD-KINETICK-HONDA.jpg",
+    "banner": "/assets/image/banner/fbd-kinetick-honda-banner.jpg"
+  },
+  {
+    "id": "RBD-KB4S",
+    "name": "RBD KB4S",
+    "description": "Durable bushings that reduce noise and vibration for smoother rides.",
+    "longDescription": "The RBD KB4S Brake Drum is designed to offer precise braking and improved vehicle stability. Its robust and heat-resistant build ensures long-lasting reliability under tough driving conditions.",
+    "features": [
+      "Engineered for KB4S bike models",
+      "Ensures efficient and smooth braking",
+      "Minimizes noise and vibration",
+      "Durable construction with excellent heat resistance"
+    ],
+    "category": "BRAKE DRUM",
+    "sku": "RBD-KB4S",
+    "image": "/assets/image/products/RBD-KB4S.jpg",
+    "banner": "/assets/image/banner/rbd-kb4s-banner.jpg"
+  },
+  {
+    "id": "FBD-ACTIVA",
+    "name": "FBD ACTIVA",
+    "description": "Durable bushings that reduce noise and vibration for smoother rides.",
+    "longDescription": "The FBD ACTIVA Brake Drum delivers superior braking performance for Honda Activa scooters. Its advanced design minimizes vibrations and ensures consistent performance over long usage.",
+    "features": [
+      "Specially designed for Honda Activa models",
+      "Provides smooth and reliable braking",
+      "Reduces vibration and improves ride comfort",
+      "Durable and heat-resistant design for long life"
+    ],
+    "category": "BRAKE DRUM",
+    "sku": "FBD-ACTV",
+    "image": "/assets/image/products/FBD-ACTIVA.jpg",
+    "banner": "/assets/image/banner/fbd-activa-banner.jpg"
+  },
+  {
+    "id": "FBD-KB4S",
+    "name": "FBD KB4S",
+    "description": "Durable bushings that reduce noise and vibration for smoother rides.",
+    "longDescription": "The FBD KB4S Brake Drum ensures strong braking control and durability for long-lasting use. It is designed to minimize wear and deliver balanced braking under all road conditions.",
+    "features": [
+      "Made for KB4S two-wheelers",
+      "Ensures balanced braking control",
+      "Vibration and noise reduction system",
+      "Long service life and high heat resistance"
+    ],
+    "category": "BRAKE DRUM",
+    "sku": "FBD-KB4S",
+    "image": "/assets/image/products/FBD-KB4S.jpg",
+    "banner": "/assets/image/banner/fbd-kb4s-banner.jpg"
+  },
+  {
+    "id": "RBD-HONDA-SHINE",
+    "name": "RBD HONDA SHINE",
+    "description": "Durable bushings that reduce noise and vibration for smoother rides.",
+    "longDescription": "The RBD HONDA SHINE Brake Drum is precision-built for smooth and reliable braking performance. It ensures stability, reduces vibration, and provides superior wear resistance for extended use.",
+    "features": [
+      "Specifically designed for Honda Shine motorcycles",
+      "Smooth and stable braking performance",
+      "Reduces vibration and operational noise",
+      "Durable and heat-tolerant material construction"
+    ],
+    "category": "BRAKE DRUM",
+    "sku": "RBD-HSHN",
+    "image": "/assets/image/products/RBD-HONDA-SHINE.jpg",
+    "banner": "/assets/image/banner/rbd-honda-shine-banner.jpg"
+  },
+
+  {
+    "id": "RBD-TVS-VICTOR",
+    "name": "RBD TVS VICTOR",
+    "description": "Durable bushings that reduce noise and vibration for smoother rides.",
+    "longDescription": "The RBD TVS VICTOR Brake Drum is engineered for consistent braking performance and stability. Designed with precision for TVS Victor models, it offers reduced vibration, enhanced control, and long-lasting reliability.",
+    "features": [
+      "Optimized for TVS Victor motorcycles",
+      "Provides stable and efficient braking",
+      "Reduces vibration and noise for smooth rides",
+      "Durable and heat-resistant construction"
+    ],
+    "category": "BRAKE DRUM",
+    "sku": "RBD-TVSVC",
+    "image": "/assets/image/products/RBD-TVS-VICTOR.jpg",
+    "banner": "/assets/image/banner/rbd-tvs-victor-banner.jpg"
+  },
+  {
+    "id": "RBD-LML-XE",
+    "name": "RBD LML-XE",
+    "description": "Durable bushings that reduce noise and vibration for smoother rides.",
+    "longDescription": "The RBD LML-XE Brake Drum ensures superior braking control and longer service life. Built for LML XE scooters, it offers minimal vibration, excellent heat resistance, and smooth performance.",
+    "features": [
+      "Designed for LML XE scooters",
+      "Provides consistent and responsive braking",
+      "Reduces noise and vibration during rides",
+      "Highly durable and heat-tolerant structure"
+    ],
+    "category": "BRAKE DRUM",
+    "sku": "RBD-LMLXE",
+    "image": "/assets/image/products/RBD-LML-XE.jpg",
+    "banner": "/assets/image/banner/rbd-lml-xe-banner.jpg"
+  },
+  {
+    "id": "RBD-SUPER-SPLENDER",
+    "name": "RBD SUPER SPLENDER",
+    "description": "Durable bushings that reduce noise and vibration for smoother rides.",
+    "longDescription": "The RBD SUPER SPLENDER Brake Drum is designed for precision and strength, delivering stable braking and enhanced performance. It provides a smooth and noise-free experience for daily commuting.",
+    "features": [
+      "Specially designed for Hero Super Splendor bikes",
+      "Ensures balanced and smooth braking",
+      "Minimizes vibration and enhances control",
+      "Long-lasting material with excellent heat dissipation"
+    ],
+    "category": "BRAKE DRUM",
+    "sku": "RBD-SPL",
+    "image": "/assets/image/products/RBD-SUPER-SPLENDER.jpg",
+    "banner": "/assets/image/banner/rbd-super-splender-banner.jpg"
+  },
+  {
+    "id": "RBD-TVS-CHETAK",
+    "name": "RBD TVS CHETAK",
+    "description": "Durable bushings that reduce noise and vibration for smoother rides.",
+    "longDescription": "The RBD TVS CHETAK Brake Drum provides reliable braking with advanced stability and smooth operation. It is built for long-term durability with excellent heat resistance.",
+    "features": [
+      "Tailored for TVS Chetak scooters",
+      "Ensures precise braking and stability",
+      "Minimizes noise and vibration levels",
+      "Durable and long-lasting metal composition"
+    ],
+    "category": "BRAKE DRUM",
+    "sku": "RBD-TVSCH",
+    "image": "/assets/image/products/RBD-TVS-CHETAK.jpg",
+    "banner": "/assets/image/banner/rbd-tvs-chetak-banner.jpg"
+  },
+  {
+    "id": "CLUTCH-COVER-100CC",
+    "name": "CLUTCH COVER 100CC",
+    "description": "Durable bushings that reduce noise and vibration for smoother rides.",
+    "longDescription": "The CLUTCH COVER 100CC Brake Drum is engineered to provide consistent braking force and stability for 100cc bikes. Its robust design enhances durability and reduces operational vibration.",
+    "features": [
+      "Suitable for 100cc two-wheeler models",
+      "Provides consistent braking response",
+      "Reduces noise and vibration efficiently",
+      "Built for high durability and heat resistance"
+    ],
+    "category": "BRAKE DRUM",
+    "sku": "CC-100CC",
+    "image": "/assets/image/products/CLUTCH-COVER-100CC.jpg",
+    "banner": "/assets/image/banner/clutch-cover-100cc-banner.jpg"
+  },
+  {
+    "id": "Hub-Comp-Scooter",
+    "name": "Hub Comp.Scooter",
+    "description": "The Hub Comp.Scooter ensures smooth wheel performance and stability for scooters, offering reliable strength and precision engineering.",
+    "longDescription": "The Hub Comp.Scooter is a high-quality wheel hub assembly designed specifically for scooters. It provides superior balance, reduces friction, and ensures smooth rotation for enhanced riding comfort. Manufactured with heat-treated materials, this hub offers exceptional durability and resistance to wear, ensuring consistent performance in various road conditions.",
+    "features": [
+      "Provides smooth and stable wheel rotation",
+      "Enhances scooter handling and riding comfort",
+      "Made with durable, heat-treated materials",
+      "Reduces vibration and improves longevity"
+    ],
+    "category": "ENGINE & WHEEL",
+    "sku": "HUB-SCTR",
+    "image": "/assets/image/products/Hub-Comp.Scooter.jpg",
+    "banner": "/assets/image/banner/hub-comp-scooter-banner.jpg"
+  },
+  {
+    "id": "Hub-Comp-Motorcycle",
+    "name": "Hub Comp.Motorcycle",
+    "description": "The Hub Comp.Motorcycle ensures precise wheel alignment and smooth rotation, delivering stable and efficient performance for motorcycles.",
+    "longDescription": "Engineered for durability and precision, the Hub Comp.Motorcycle offers superior wheel balance and stability. Designed to withstand high loads and continuous operation, it ensures smooth wheel rotation, minimizes vibration, and improves handling. Ideal for a wide range of motorcycle models requiring dependable hub performance.",
+    "features": [
+      "Provides stable and smooth wheel movement",
+      "Reduces vibration and enhances ride comfort",
+      "High-strength material for extended durability",
+      "Compatible with multiple motorcycle types"
+    ],
+    "category": "ENGINE & WHEEL",
+    "sku": "HUB-MC",
+    "image": "/assets/image/products/Hub-Comp.Motorcycle.jpg",
+    "banner": "/assets/image/banner/hub-comp-motorcycle-banner.jpg"
+  },
+  {
+    "id": "Cover-L-Side",
+    "name": "Cover L.Side",
+    "description": "The Cover L.Side provides reliable protection for internal engine components while improving the engine’s exterior look.",
+    "longDescription": "The Cover L.Side is a high-quality protective casing built to safeguard critical engine components from dust, heat, and external damage. With its precision-fit design and corrosion-resistant material, it ensures long-lasting performance and a refined appearance for the motorcycle’s left side assembly.",
+    "features": [
+      "Shields engine internals from debris and heat",
+      "Precision-fit for secure and easy installation",
+      "Corrosion and temperature-resistant build",
+      "Improves engine appearance and durability"
+    ],
+    "category": "ENGINE & WHEEL",
+    "sku": "CVR-LS",
+    "image": "/assets/image/products/Cover-L.Side.jpg",
+    "banner": "/assets/image/banner/cover-l-side-banner.jpg"
+  },
+  {
+    "id": "Crank-Case-R",
+    "name": "Crank Case R",
+    "description": "The Crank Case R ensures optimal engine protection and efficient performance through precision casting and superior sealing.",
+    "longDescription": "The Crank Case R is a precision-engineered right-side crankcase designed to provide a strong housing for engine components. It enhances oil retention, cooling efficiency, and overall engine stability. Built with high-grade materials, it offers resistance to heat, vibration, and mechanical wear for reliable long-term performance.",
+    "features": [
+      "High-precision casting ensures perfect fit and strength",
+      "Improves engine cooling and lubrication flow",
+      "Provides excellent sealing to prevent oil leakage",
+      "Durable, heat- and wear-resistant structure"
+    ],
+    "category": "ENGINE & WHEEL",
+    "sku": "CCR-R",
+    "image": "/assets/image/products/Crank-Case-R.jpg",
+    "banner": "/assets/image/banner/crank-case-r-banner.jpg"
+  },
+  {
+    "id": "Cover-Plate-P-T-O(Aluminium)",
+    "name": "Cover Plate P-T-O(Aluminium)",
+    "description": "The Cover Plate P-T-O(Aluminium) ensures durable protection and efficient performance for Power Take-Off systems.",
+    "longDescription": "The Cover Plate P-T-O(Aluminium) is a precision-cast aluminium component designed to protect and seal the Power Take-Off mechanism. Its lightweight yet strong construction ensures heat resistance, corrosion protection, and a long operational life. Perfect for maintaining gear stability and preventing contamination within the gearbox assembly.",
+    "features": [
+      "Provides reliable protection for PTO assemblies",
+      "Lightweight aluminium construction for durability",
+      "Corrosion and heat-resistant design",
+      "Ensures tight sealing and vibration control"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "CPPTO-AL",
+    "image": "/assets/image/products/Cover-Plate-P-T-O(Aluminium).jpg",
+    "banner": "/assets/image/banner/cover-plate-p-to-banner.jpg"
+  },
+  {
+    "id": "Cover-Plates-Cambox-Housing",
+    "name": "Cover Plates Cambox Housing",
+    "description": "The Cover Plates Cambox Housing offers precise coverage and protection for cambox assemblies, ensuring smooth engine performance.",
+    "longDescription": "The Cover Plates Cambox Housing is engineered to shield and support the cambox mechanism in engine systems. Manufactured with high-grade materials, it provides excellent heat resistance, dimensional stability, and secure sealing to prevent oil leakage and dust entry. Its precision fit guarantees efficient engine operation and extended part life.",
+    "features": [
+      "Protects cambox components from heat and debris",
+      "Provides precise fit for improved sealing",
+      "Durable material with high heat resistance",
+      "Ensures reliable engine performance"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "CP-CHS",
+    "image": "/assets/image/products/Cover-Plates-Cambox-Housing.jpg",
+    "banner": "/assets/image/banner/cover-plates-cambox-housing-banner.jpg"
+  },
+  {
+    "id": "Cover-Assy-Top-Sub(1Ton)",
+    "name": "Cover Assy Top Sub(1Ton)",
+    "description": "The Cover Assy Top Sub(1Ton) provides strong and reliable sealing for heavy-duty gearbox assemblies.",
+    "longDescription": "The Cover Assy Top Sub(1Ton) is specifically designed for heavy-duty vehicle applications. It ensures smooth gear shifting, minimizes oil leakage, and maintains internal cleanliness. Built from high-strength alloy, this cover provides excellent resistance to heat, vibration, and wear—making it ideal for long-term industrial or transport use.",
+    "features": [
+      "Ensures smooth and stable gear shifting",
+      "Prevents oil leakage with precise sealing",
+      "High-strength alloy construction for durability",
+      "Withstands heavy loads and high temperatures"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "CAT-1T",
+    "image": "/assets/image/products/Cover-Assy-top-sub(1ton).jpg",
+    "banner": "/assets/image/banner/cover-assy-top-sub-banner.jpg"
+  },
+  {
+    "id": "Cover-Assy-With-Bush-Rear",
+    "name": "Cover Assy With Bush Rear",
+    "tag": "New",
+    "description": "The Cover Assy With Bush Rear provides robust support and smooth rear assembly operation with integrated bushing technology.",
+    "longDescription": "The Cover Assy With Bush Rear is engineered to deliver stability and precision for rear-end assemblies. It integrates a high-quality bush to minimize friction and vibration, enhancing alignment and wear resistance. Built for demanding environments, it ensures smooth performance and extended component lifespan.",
+    "features": [
+      "Integrated bush for vibration-free operation",
+      "Enhances stability and mechanical alignment",
+      "Corrosion and wear-resistant finish",
+      "Ideal for heavy-duty and long-term usage"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "COV-BSH-RR",
+    "image": "/assets/image/products/Cover-Assy-with-buss-Rear.jpg",
+    "banner": "/assets/image/banner/cover-assy-with-bush-rear-banner.jpg"
+  },
+  {
+    "id": "Adapter-Plate-Oil-Sump",
+    "name": "Adapter Plate, Oil Sump",
+    "description": "The Adapter Plate, Oil Sump ensures efficient oil circulation and leak-free sealing within the engine assembly.",
+    "longDescription": "The Adapter Plate, Oil Sump is a precisely machined component designed to connect and seal the engine block and oil sump. It promotes efficient oil flow and prevents leakage under high pressure and temperature. Built from durable, corrosion-resistant materials, it guarantees reliable performance and easy installation for a variety of engine configurations.",
+    "features": [
+      "Ensures leak-free oil flow and pressure balance",
+      "Precision-machined for accurate fitment",
+      "Corrosion and heat-resistant construction",
+      "Improves engine lubrication efficiency"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "ADP-OLS",
+    "image": "/assets/image/products/Adapter-plate-oil-sump.jpg",
+    "banner": "/assets/image/banner/adapter-plate-oil-sump-banner.jpg"
+  },
+  {
+    "id": "Water-Box-Assy",
+    "name": "Water Box Assy",
+    "description": "The Water Box Assy provides efficient cooling and durable protection for engine water flow systems.",
+    "longDescription": "The Water Box Assy is a critical cooling system component designed to manage and distribute coolant flow within the engine. Built from high-grade materials, it resists corrosion, heat, and pressure while maintaining precise sealing. This ensures optimal temperature regulation and extends the life of both the coolant and engine parts.",
+    "features": [
+      "Ensures smooth coolant flow and circulation",
+      "Prevents leakage and overheating",
+      "Corrosion and temperature-resistant design",
+      "Enhances overall cooling efficiency"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "WBX-A01",
+    "image": "/assets/image/products/Water-box-Assy.jpg",
+    "banner": "/assets/image/banner/water-box-assy-banner.jpg"
+  },
+  {
+    "id": "Gear-Case-Cover-Front",
+    "name": "Gear Case Cover Front",
+    "description": "The Gear Case Cover Front provides durable protection and precise sealing for gearbox components.",
+    "longDescription": "The Gear Case Cover Front is a precision-engineered component designed to protect internal gear mechanisms from dust, debris, and heat. It ensures a secure seal to prevent oil leakage while maintaining smooth gear operation. Manufactured from high-strength materials, this cover enhances gearbox durability and reliability under demanding conditions.",
+    "features": [
+      "Protects gearbox and internal gear components",
+      "Ensures tight sealing to prevent oil leakage",
+      "High-strength, heat-resistant construction",
+      "Improves overall gearbox reliability and life"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "GCC-FR",
+    "image": "/assets/image/products/Gare-case-cover-front.jpg",
+    "banner": "/assets/image/banner/gear-case-cover-front-banner.jpg"
+  },
+  {
+    "id": "Adapter-Plate",
+    "name": "Adapter Plate",
+    "description": "The Adapter Plate provides secure connection and alignment between engine and gearbox assemblies.",
+    "longDescription": "The Adapter Plate is designed to ensure accurate alignment and secure fitting between the engine block and gearbox housing. Built from precision-machined steel or alloy, it minimizes vibration, improves structural integrity, and enhances transmission performance. Ideal for maintaining balance and efficient power transfer in engine systems.",
+    "features": [
+      "Provides stable alignment between assemblies",
+      "Reduces vibration and mechanical stress",
+      "High-precision machining for perfect fit",
+      "Durable and corrosion-resistant build"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "ADP-PLT",
+    "image": "/assets/image/products/Adapter-plate.jpg",
+    "banner": "/assets/image/banner/adapter-plate-banner.jpg"
+  },
+  {
+    "id": "Bracket-Alternator-Mtg",
+    "name": "Bracket Alternator Mtg",
+    "description": "The Bracket Alternator Mtg ensures firm support and alignment for the alternator assembly.",
+    "longDescription": "The Bracket Alternator Mtg is a robust and precisely formed mounting bracket designed to securely hold the alternator in place. It minimizes vibration, ensures correct belt alignment, and enhances alternator performance. Made from durable metal alloys, it withstands high temperatures and engine vibrations for reliable long-term operation.",
+    "features": [
+      "Provides stable mounting for alternator",
+      "Ensures accurate alignment and tension",
+      "Reduces vibration and mechanical stress",
+      "Durable, corrosion-resistant metal design"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "BRK-ALT",
+    "image": "/assets/image/products/Bracket-Alternator-Mtg.jpg",
+    "banner": "/assets/image/banner/bracket-alternator-mtg-banner.jpg"
+  },
+  {
+    "id": "Top-Cover-CNG",
+    "name": "Top Cover CNG",
+    "description": "The Top Cover CNG offers superior protection and sealing for CNG engine assemblies.",
+    "longDescription": "The Top Cover CNG is specifically designed for CNG engine systems, providing a strong seal and smooth surface finish to protect internal components. It helps maintain consistent pressure, prevents gas leakage, and enhances thermal efficiency. Its high-strength construction ensures long-lasting performance under high-temperature operating conditions.",
+    "features": [
+      "Prevents gas leakage and maintains pressure",
+      "Ensures tight sealing and smooth operation",
+      "Heat- and corrosion-resistant material",
+      "Ideal for high-performance CNG engines"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "TOP-CNG",
+    "image": "/assets/image/products/Top-cover-cng.jpg",
+    "banner": "/assets/image/banner/top-cover-cng-banner.jpg"
+  },
+  {
+    "id": "Front-Cover-TCIC",
+    "name": "Front Cover TCIC",
+    "description": "The Front Cover TCIC delivers precise sealing and reliable protection for turbocharged engines.",
+    "longDescription": "The Front Cover TCIC is engineered for Turbocharged Intercooled (TCIC) engines, providing high-strength sealing and protection for front-end components. It reduces vibration, ensures leak-free operation, and withstands high pressure and temperature environments. Built for long service life, it maintains consistent performance in demanding conditions.",
+    "features": [
+      "Designed for TCIC engine applications",
+      "Provides reliable sealing and vibration reduction",
+      "Resistant to high heat and pressure",
+      "Ensures durability and consistent engine performance"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "FC-TCIC",
+    "image": "/assets/image/products/Front-cover-Tcic.jpg",
+    "banner": "/assets/image/banner/front-cover-tcic-banner.jpg"
+  },
+  {
+    "id": "Cover-Assy-with-Bush-Rear-(BS4)",
+    "name": "Cover Assy with Bush Rear (BS4)",
+    "description": "The Cover Assy with Bush Rear (BS4) provides durable support and smooth rear assembly operation for BS4 engines.",
+    "longDescription": "The Cover Assy with Bush Rear (BS4) is precision-engineered for BS4 models, integrating a heavy-duty bush for vibration reduction and smoother operation. It enhances structural strength, ensures perfect alignment, and improves wear resistance. Designed for longevity, it performs reliably under high-load and high-temperature conditions.",
+    "features": [
+      "Optimized for BS4 engine configurations",
+      "Integrated bush for smoother operation",
+      "Enhances stability and component alignment",
+      "Durable, heat- and corrosion-resistant design"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "COV-BSH-BS4",
+    "image": "/assets/image/products/Cover-Assy-with-bush-rear(Bs4).jpg",
+    "banner": "/assets/image/banner/cover-assy-with-bush-bs4-banner.jpg"
+  },
+  {
+    "id": "Rear-cover-LH-speedo",
+    "name": "Rear cover LH speedo",
+    "description": "Durable bushings that reduce noise and vibration for smoother rides.",
+    "longDescription": "The Front Cover (Fe) provides strong housing support and ensures reliable operation under varying temperatures. Its robust construction offers excellent vibration resistance and long service life.",
+    "features": [
+      "High-strength Fe composition for durability",
+      "Excellent vibration and heat resistance",
+      "Precision-fit design for enhanced sealing",
+      "Long-lasting performance in demanding environments"
+    ],
+    "category": "ENGINE & GEARBOX",
+    "sku": "FC-FE",
+    "image": "/assets/image/products/Rear-cover-LH-speedo.jpg",
+    "banner": "/assets/image/banner/front-cover-fe-banner.jpg"
+  }
+]

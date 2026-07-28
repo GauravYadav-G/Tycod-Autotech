@@ -1,0 +1,264 @@
+[
+  {
+    "img": "/assets/image/blog/DIE-CASTING.jpg",
+    "tag": "DIE CASTING",
+    "title": "High-precision aluminium die-cast components for automotive needs",
+    "author": "Tycod Autotech",
+    "date": "2025",
+    "time": "2 min read",
+    "comments": 0,
+    "content": [
+      "Aluminium die casting is a vital process in automotive manufacturing, ensuring durability and precision in every component.",
+      "Our die-cast components are engineered with high-quality alloys that provide strength, lightweight structure, and corrosion resistance.",
+      "We utilize advanced automated systems to maintain consistency and meet international automotive standards."
+    ],
+    "whyChoose": [
+      "ISO-certified production process",
+      "Lightweight and corrosion-resistant materials",
+      "State-of-the-art die-casting technology",
+      "Proven track record with global OEMs"
+    ],
+    "highlights": [
+      {
+        "title": "Precision Engineering",
+        "desc": "Ensures zero-defect output."
+      },
+      { "title": "Advanced Machinery", "desc": "Automated die-casting lines." },
+      {
+        "title": "Durability",
+        "desc": "High strength-to-weight ratio components."
+      }
+    ],
+    "related": [1, 2]
+  },
+  {
+    "img": "/assets/image/blog/MANUFACTURING.jpg",
+    "tag": "MANUFACTURING",
+    "title": "Modern casting techniques revolutionizing the auto industry",
+    "author": "Tycod Autotech",
+    "date": "2025",
+    "time": "3 min read",
+    "comments": 4,
+    "content": [
+      "Casting technology has evolved drastically in recent years.",
+      "Modern methods like vacuum die casting and squeeze casting ensure higher accuracy, strength, and reduced porosity.",
+      "These innovations allow automotive engineers to design lighter and more efficient vehicles."
+    ],
+    "whyChoose": [
+      "Continuous R&D for process innovation",
+      "Adoption of latest casting technologies",
+      "Consistent quality checks and testing",
+      "Flexible production capabilities"
+    ],
+    "highlights": [
+      {
+        "title": "Efficiency",
+        "desc": "Reduced cycle time and material waste."
+      },
+      { "title": "Sustainability", "desc": "Eco-friendly casting processes." },
+      {
+        "title": "Innovation",
+        "desc": "Integration of smart manufacturing tools."
+      }
+    ],
+    "related": [0, 2]
+  },
+  {
+    "img": "/assets/image/blog/AUTOMATION.jpg",
+    "tag": "AUTOMATION",
+    "title": "How automation in die casting boosts productivity",
+    "author": "Tycod Autotech",
+    "date": "2025",
+    "time": "4 min read",
+    "comments": 2,
+    "content": [
+      "Automation in die casting eliminates human error and increases precision.",
+      "Through robotics, sensors, and AI-driven quality control, we achieve higher consistency and productivity.",
+      "The result — faster production cycles and better quality output for automotive clients."
+    ],
+    "whyChoose": [
+      "Fully automated casting lines",
+      "AI-driven quality monitoring",
+      "24/7 production capability",
+      "Reduced operational costs"
+    ],
+    "highlights": [
+      {
+        "title": "Smart Manufacturing",
+        "desc": "Seamless integration with IoT devices."
+      },
+      {
+        "title": "High Efficiency",
+        "desc": "Faster turnaround with fewer errors."
+      },
+      {
+        "title": "Quality Control",
+        "desc": "Automated inspection at every step."
+      }
+    ],
+    "related": [0, 3]
+  },
+  {
+    "img": "/assets/image/blog/ENGINEERING.jpg",
+    "tag": "AUTO PARTS",
+    "title": "High-Performance Auto Parts for Modern Vehicles",
+    "author": "Tycod Autotech",
+    "date": "2024",
+    "time": "3 min read",
+    "comments": 3,
+    "content": [
+      "At Tycod Autotech, innovation drives every stage of our auto part manufacturing process. We specialize in producing precision-engineered aluminium components for two- and four-wheelers that ensure strength, durability, and performance.",
+      "Our team leverages advanced CAD/CAM software, automated die-casting technology, and CNC machining to achieve high dimensional accuracy and consistent quality across all parts.",
+      "By integrating modern design techniques with customer-specific requirements, we deliver reliable components that power leading automotive brands across India."
+    ],
+    "whyChoose": [
+      "Expertise in two- and four-wheeler component manufacturing",
+      "Advanced CNC and die-casting facilities for superior accuracy",
+      "Customized engineering solutions tailored to OEM needs",
+      "Proven track record with top automotive manufacturers"
+    ],
+    "highlights": [
+      {
+        "title": "Precision Manufacturing",
+        "desc": "Tight tolerance control ensures flawless fit and function."
+      },
+      {
+        "title": "Advanced Materials",
+        "desc": "High-grade aluminium alloys for lightweight durability."
+      },
+      {
+        "title": "OEM Partnership",
+        "desc": "Trusted supplier to India’s leading two- & four-wheeler brands."
+      }
+    ],
+    "related": [2, 5]
+  },
+  {
+    "img": "/assets/image/blog/DESIGN.jpg",
+    "tag": "DESIGN",
+    "title": "Design optimization for efficient die-cast parts",
+    "author": "Tycod Autotech",
+    "date": "2024",
+    "time": "3 min read",
+    "comments": 5,
+    "content": [
+      "The design of die-cast components plays a crucial role in determining their performance.",
+      "Our design team uses CAD/CAM software to create optimized geometries that reduce material waste and increase strength.",
+      "Efficient design directly translates into cost savings and sustainability."
+    ],
+    "whyChoose": [
+      "Expert CAD/CAM designers",
+      "Material-efficient structures",
+      "Reduced cycle times",
+      "Cost-saving optimization techniques"
+    ],
+    "highlights": [
+      {
+        "title": "Lightweight Design",
+        "desc": "Better fuel efficiency for vehicles."
+      },
+      {
+        "title": "High Strength",
+        "desc": "Structural integrity at every scale."
+      },
+      {
+        "title": "Eco-Friendly",
+        "desc": "Reduced carbon footprint production."
+      }
+    ],
+    "related": [3, 6]
+  },
+  {
+    "img": "/assets/image/blog/QUALITY-CONTROL.png",
+    "tag": "QUALITY CONTROL",
+    "title": "Ensuring flawless quality in aluminium die-cast parts",
+    "author": "Tycod Autotech",
+    "date": "2023",
+    "time": "2 min read",
+    "comments": 7,
+    "content": [
+      "Quality assurance is at the heart of everything we produce.",
+      "Each part undergoes multiple inspection stages — from dimensional checks to surface finish analysis.",
+      "We ensure our components meet strict automotive standards before shipment."
+    ],
+    "whyChoose": [
+      "Certified inspection processes",
+      "Automated defect detection systems",
+      "Comprehensive testing procedures",
+      "Zero-defect manufacturing philosophy"
+    ],
+    "highlights": [
+      { "title": "Inspection Tools", "desc": "CMM, X-Ray, and 3D Scanning." },
+      {
+        "title": "Defect-Free Output",
+        "desc": "Consistent quality assurance."
+      },
+      {
+        "title": "Traceability",
+        "desc": "Every part tracked from start to finish."
+      }
+    ],
+    "related": [4, 7]
+  },
+  {
+    "img": "/assets/image/blog/INNOVATION.jpg",
+    "tag": "INNOVATION",
+    "title": "Sustainable innovation in die casting for the future",
+    "author": "Tycod Autotech",
+    "date": "2023",
+    "time": "4 min read",
+    "comments": 6,
+    "content": [
+      "Innovation drives sustainability and efficiency.",
+      "We invest heavily in research and green technologies to create eco-friendly die-cast parts.",
+      "Our goal is to align manufacturing with a sustainable future."
+    ],
+    "whyChoose": [
+      "Focus on eco-friendly materials",
+      "Green energy integration",
+      "Continuous process innovation",
+      "Commitment to carbon neutrality"
+    ],
+    "highlights": [
+      {
+        "title": "Sustainability",
+        "desc": "Environmentally responsible processes."
+      },
+      { "title": "Research Driven", "desc": "Continuous material innovation." },
+      { "title": "Efficiency", "desc": "Reduced energy consumption per unit." }
+    ],
+    "related": [5, 7]
+  },
+  {
+    "img": "/assets/image/blog/COMPANY-INSIGHTS.jpg",
+    "tag": "COMPANY INSIGHTS",
+    "title": "Meet the team behind Tycod’s automotive excellence",
+    "author": "Tycod Autotech",
+    "date": "2023",
+    "time": "3 min read",
+    "comments": 9,
+    "content": [
+      "Behind every high-quality die-cast part is a team of dedicated professionals.",
+      "From engineers and designers to technicians and quality experts — teamwork drives our success.",
+      "Our collaborative culture ensures innovation, consistency, and customer satisfaction."
+    ],
+    "whyChoose": [
+      "Highly skilled professionals",
+      "Strong teamwork culture",
+      "Continuous training programs",
+      "Customer-first approach"
+    ],
+    "highlights": [
+      { "title": "People Power", "desc": "Expert team behind the machines." },
+      {
+        "title": "Innovation Mindset",
+        "desc": "Creative approach to challenges."
+      },
+      {
+        "title": "Customer Focus",
+        "desc": "Tailored solutions for every client."
+      }
+    ],
+    "related": [0, 6]
+  }
+]
